@@ -1,0 +1,11 @@
+{
+  "name": "clawd-notch",
+  "displayName": "Clawd Notch",
+  "description": "Lets Clawd Notch jump to the terminal a Claude Code session runs in, and type prompts sent from the phone.",
+  "version": "0.2.0",
+  "publisher": "saagii",
+  "license": "MIT",
+  "engines": { "vscode": "^1.80.0" },
+  "activationEvents": ["onStartupFinished", "onUri"],
+  "main": "./extension.js"
+}
